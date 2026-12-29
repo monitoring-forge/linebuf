@@ -1,5 +1,11 @@
 # Changelog
 
+## [v0.0.4](https://github.com/monitoring-forge/linebuf/compare/v0.0.3...v0.0.4) - 2026-12-27
+
+- Sync files with `monitoring-forge/github-common` by @monitoring-forge-files-sync-action[bot] in https://github.com/monitoring-forge/linebuf/pull/20
+- ci: bump Songmu/tagpr from 1.22.0 to 1.22.1 in the tagpr group by @dependabot[bot] in https://github.com/monitoring-forge/linebuf/pull/22
+- ci: bump actions/create-github-app-token from 3.4.0 to 3.5.0 in the dependencies group by @dependabot[bot] in https://github.com/monitoring-forge/linebuf/pull/23
+
 ## [v0.0.3](https://github.com/monitoring-forge/linebuf/compare/v0.0.2...v0.0.3) - 2026-12-01
 
 - Sync files with `monitoring-forge/github-common` by @monitoring-forge-files-sync-action[bot] in https://github.com/monitoring-forge/linebuf/pull/8
