@@ -1,5 +1,9 @@
 # Changelog
 
+## [v0.0.5](https://github.com/monitoring-forge/linebuf/compare/v0.0.4...v0.0.5) - 2027-01-02
+
+- Sync files with `monitoring-forge/github-common` by @monitoring-forge-files-sync-action[bot] in https://github.com/monitoring-forge/linebuf/pull/24
+
 ## [v0.0.4](https://github.com/monitoring-forge/linebuf/compare/v0.0.3...v0.0.4) - 2026-12-27
 
 - Sync files with `monitoring-forge/github-common` by @monitoring-forge-files-sync-action[bot] in https://github.com/monitoring-forge/linebuf/pull/20
